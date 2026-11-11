@@ -3,7 +3,7 @@ config_version: v1beta1
 source_url: https://raw.githubusercontent.com/dhinus/wikidata-painters/refs/heads/main/toolforge.yaml
 defaults:
   alerts:
-    enabled: true
+    notify: true
 components:
   web:
     build:
