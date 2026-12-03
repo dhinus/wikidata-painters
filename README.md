@@ -18,31 +18,27 @@ npm run dev
 
 ## Deploying
 
-This project is deployed on [Toolforge](https://wikitech.wikimedia.org/wiki/Portal:Toolforge).
+This project is deployed on
+[Toolforge](https://wikitech.wikimedia.org/wiki/Portal:Toolforge) and the
+deployment configuration is in [toolforge.yaml](toolforge.yaml).
 
 If you are a member of the `whopaintedthis` project on Toolforge, you can
-trigger a build with:
+deploy the latest version from Git with:
 
 ```
 ssh login.toolforge.org
 $ become whopaintedthis
-$ toolforge build start -L https://github.com/dhinus/wikidata-painters
+$ toolforge deploy create
 ```
 
-To start/stop/restart the webservice:
-
-```
-toolforge webservice buildservice start --mount=none
-toolforge webservice buildservice stop
-toolforge webservice buildservice restart
-```
+## Debugging
 
 To see the logs:
 
 ```
-toolforge webservice logs
+toolforge jobs logs web
 ```
 
 See also:
-* https://wikitech.wikimedia.org/wiki/Help:Toolforge/Building_container_images
+* https://wikitech.wikimedia.org/wiki/Help:Toolforge/Deploy_your_tool
 * https://wikitech.wikimedia.org/wiki/Help:Toolforge/Building_container_images/My_first_static_tool_using_Node.js
